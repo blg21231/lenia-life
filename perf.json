@@ -1,0 +1,8 @@
+{
+  "backend": "cpu",
+  "size": 256,
+  "steps": 100,
+  "stepsPerSec": 9.11,
+  "hardwareGpu": false,
+  "timestamp": "2026-06-14T20:40:55.388Z"
+}
